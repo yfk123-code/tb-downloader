@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>TeraBox Downloader & Watcher</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-box"></i> TeraBox Downloader</h1>
+        <p>Paste your TeraBox link to Download or Watch Online</p>
+
+        <div class="input-group">
+            <input type="text" id="teraboxLink" placeholder="https://teraboxapp.com/s/..." />
+            <button id="fetchBtn" class="btn-primary">Get Video</button>
+        </div>
+
+        <div class="loading" id="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Fetching video info...</p>
+        </div>
+
+        <div class="action-buttons" id="actionButtons" style="display: none;">
+            <a id="watchLink" class="btn-watch" target="_blank">
+                <i class="fas fa-play-circle"></i> Watch Online
+            </a>
+            <a id="downloadLink" class="btn-download" download>
+                <i class="fas fa-download"></i> Download Now
+            </a>
+        </div>
+
+        <footer>
+            <p>Supports TeraBox Public Share Links Only</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

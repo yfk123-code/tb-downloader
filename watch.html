@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Watch Online - TeraBox</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        .ad-banner {
+            background: #f1c40f;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+            font-weight: bold;
+            color: #2c3e50;
+            text-align: center;
+        }
+        .video-container {
+            margin: 30px auto;
+            max-width: 800px;
+            background: #000;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        video {
+            width: 100%;
+            display: block;
+        }
+        .content-section {
+            margin: 40px auto;
+            max-width: 800px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container" style="padding: 20px; max-width: 100%;">
+        <h1>▶️ Watch Online</h1>
+        <p id="videoTitle">Loading...</p>
+
+        <!-- AD BANNER PLACEHOLDER -->
+        <div class="ad-banner">
+            📢 Advertisement Space — Insert AdMob/AdSense Code Here
+        </div>
+
+        <!-- VIDEO PLAYER -->
+        <div class="video-container">
+            <video id="videoPlayer" controls></video>
+        </div>
+
+        <!-- MORE ADS / CONTENT -->
+        <div class="content-section">
+            <h3>More From This Channel</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="ad-banner">
+                📺 Another Ad Slot — Monetize with Multiple Platforms
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2025 TeraBox Downloader | For Educational Use Only</p>
+        </footer>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const videoUrl = decodeURIComponent(urlParams.get('url'));
+        const title = decodeURIComponent(urlParams.get('title') || 'Untitled Video');
+
+        document.getElementById('videoTitle').innerText = title;
+        const videoPlayer = document.getElementById('videoPlayer');
+        videoPlayer.src = videoUrl;
+
+        videoPlayer.addEventListener('loadedmetadata', () => {
+            document.title = `▶️ ${title}`;
+        });
+    </script>
+</body>
+</html>
